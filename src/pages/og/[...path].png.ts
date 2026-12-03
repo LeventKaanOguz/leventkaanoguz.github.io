@@ -179,7 +179,7 @@ function ogCard(title: string, description: string | undefined, type: string) {
               textTransform: 'uppercase',
             },
           },
-          'as-folio',
+          site.title,
         ),
       ),
     ),

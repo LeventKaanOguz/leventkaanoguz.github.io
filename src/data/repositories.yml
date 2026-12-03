@@ -1,13 +1,9 @@
 github_users:
-  - torvalds
-  - dadangnh
+  - LeventKaanOguz
 
 github_repos:
-  - dadangnh/as-folio
-  - torvalds/linux
-  - git/git
-  - python/cpython
-  - astro/astro
-  - tailwindlabs/tailwindcss
+  - LeventKaanOguz/Quarkonium-System
+  - LeventKaanOguz/Pi-Course-Templates
+  - LeventKaanOguz/PHYS107-108-Report-Template
 
 repo_description_lines_max: 2

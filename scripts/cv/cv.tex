@@ -1,0 +1,58 @@
+% Curriculum vitae. Same content as src/data/cv.yml.
+% Build:  latexmk -xelatex -outdir=build cv.tex
+%         cp build/cv.pdf ../../public/assets/pdf/levent-kaan-oguz-cv.pdf
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{fontspec}
+\usepackage{enumitem,titlesec,xcolor}
+\usepackage[hidelinks]{hyperref}
+\defaultfontfeatures{Ligatures=TeX}
+\definecolor{accent}{HTML}{1F4E79}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\entry}[2]{\textbf{#1}\\{#2}\par}
+\newcommand{\head}[1]{\textbf{#1}\par}
+\begin{document}
+{\LARGE\bfseries Levent Kaan Oğuz}\par\smallskip
+Ankara, Turkey \quad·\quad \href{mailto:kaan.oguz@metu.edu.tr}{kaan.oguz@metu.edu.tr} \quad·\quad
+\href{https://leventkaanoguz.com}{leventkaanoguz.com}\\
+\href{https://github.com/LeventKaanOguz}{github.com/LeventKaanOguz} \quad·\quad
+ORCID \href{https://orcid.org/0000-0001-7985-2721}{0000-0001-7985-2721}
+
+\section{Education}
+\entry{Middle East Technical University (METU), Ankara}{Undergraduate studies in physics (senior year).}
+
+\section{Research}
+\head{Heavy quarkonium spectroscopy --- PHYS 400 thesis, with Prof.\ Altuğ Özpineci}
+\begin{itemize}
+  \item Gaussian Expansion Method applied to heavy quarkonium spectra and decay widths.
+  \item Development of \href{https://github.com/LeventKaanOguz/Quarkonium-System}{Quarkonium-System}, an open C++
+        engine for quark-model fits and their statistical comparison, with a correlated-Gaussian solver for few-body
+        systems.
+\end{itemize}
+\head{Noncommutative phase-space phenomenology --- with Prof.\ Altuğ Özpineci}
+\begin{itemize}
+  \item Aim of bounding the noncommutativity scale from CMS data, using FeynRules and MadGraph.
+\end{itemize}
+
+\section{Collaboration}
+Registered with the CMS Collaboration at CERN as a newcomer from the METU institute.
+
+\section{Teaching}
+\head{Tutoring in physics and mathematics}
+\begin{itemize}
+  \item Lectures, homework sets and exams, typeset with my own
+        \href{https://github.com/LeventKaanOguz/Pi-Course-Templates}{LaTeX templates}.
+\end{itemize}
+
+\section{Skills}
+\textbf{Programming:} C++, Python, Wolfram Language.\\
+\textbf{Scientific tools:} Eigen, CERN ROOT, FeynRules, MadGraph, LaTeX.
+
+\section{Research interests}
+Hadron spectroscopy, quark models, multiquark states, precision phenomenology and effective field theory,
+noncommutative geometry in collider physics.
+\end{document}
