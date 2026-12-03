@@ -35,7 +35,8 @@ export const site = {
   title: 'Levent Kaan Oğuz',
 
   /** Site description. Used in meta tags. */
-  description: 'Personal website of Levent Kaan Oğuz.',
+  description:
+    'Levent Kaan Oğuz, physics student at METU: heavy quarkonium spectroscopy and phenomenology.',
 
   /** Language code for the site. */
   lang: 'en',
@@ -78,10 +79,10 @@ Ankara, Turkey</p>`,
     email: 'kaan.oguz@metu.edu.tr',
     x_username: undefined as string | undefined,
     linkedin_username: undefined as string | undefined,
-    github_username: "LeventKaanOguz",
+    github_username: 'LeventKaanOguz',
     gitlab_username: undefined as string | undefined,
     /** Google Scholar user ID — the part after user= in your Scholar URL */
-    scholar_userid: 'qc6CJjYAAAAJ',
+    scholar_userid: undefined as string | undefined,
     orcid_id: '0000-0001-7985-2721',
     /** Inspire HEP author ID */
     inspire_id: undefined as string | undefined,
@@ -93,7 +94,7 @@ Ankara, Turkey</p>`,
     bluesky_handle: undefined as string | undefined,
     medium_username: undefined as string | undefined,
     /** Path to CV PDF in public/assets/pdf/ */
-    cv_pdf: '/assets/pdf/example_pdf.pdf',
+    cv_pdf: '/assets/pdf/levent-kaan-oguz-cv.pdf',
     /** Show RSS icon in social links */
     rss_icon: true,
   },
@@ -114,19 +115,10 @@ Ankara, Turkey</p>`,
      */
     items: [
       { label: 'about', href: '/' },
-      { label: 'blog', href: '/blog/' },
-      { label: 'publications', href: '/publications/' },
       { label: 'projects', href: '/projects/' },
       { label: 'repositories', href: '/repositories/' },
+      { label: 'teaching', href: '/teaching/' },
       { label: 'cv', href: '/cv/' },
-      {
-        label: 'more',
-        children: [
-          { label: 'teaching', href: '/teaching/' },
-          { label: 'people', href: '/people/' },
-          { label: 'books', href: '/books/' },
-        ],
-      },
     ] as NavItem[],
   },
 
@@ -162,22 +154,22 @@ Ankara, Turkey</p>`,
      */
     format: 'rendercv' as 'rendercv' | 'jsonresume',
     /** Path to CV PDF for the download button in public/assets/pdf/. */
-    pdfPath: '/assets/pdf/example_pdf.pdf',
+    pdfPath: '/assets/pdf/levent-kaan-oguz-cv.pdf',
   },
 
   // ─── Blog ──────────────────────────────────────────────────────────────────
 
   blog: {
     /** Name shown in the blog page heading. */
-    name: 'as-folio',
-    description: 'A simple, clean, and responsive Astro template for academics.',
+    name: 'blog',
+    description: 'Notes.',
     /** Number of posts per page. */
     postsPerPage: 5,
     /**
      * Tags shown as badges on the blog listing page header.
      * Users can click them to filter posts by tag.
      */
-    displayTags: ['formatting', 'images', 'links', 'math', 'code', 'blockquotes'],
+    displayTags: [] as string[],
     /** Categories shown as badges on the blog listing page header. */
     displayCategories: [] as string[],
     /**
@@ -201,7 +193,7 @@ Ankara, Turkey</p>`,
 
   announcements: {
     /** Show news/announcements section on the about page. */
-    enabled: true,
+    enabled: false,
     /** Enable vertical scroll if more than 3 items. */
     scrollable: true,
     /** Max news items to show (undefined = show all). */
@@ -210,14 +202,14 @@ Ankara, Turkey</p>`,
 
   latestPosts: {
     /** Show latest blog posts section on the about page. */
-    enabled: true,
+    enabled: false,
     scrollable: true,
     limit: 3 as number | undefined,
   },
 
   selectedPapers: {
     /** Show selected publications section on the about page. */
-    enabled: true,
+    enabled: false,
   },
 
   // ─── Features ─────────────────────────────────────────────────────────────
@@ -324,9 +316,9 @@ Ankara, Turkey</p>`,
      * Set to a calendar address like 'user@gmail.com' to show the embed.
      * Leave empty string to hide the calendar section entirely.
      */
-    calendarId: 'test@gmail.com' as string,
+    calendarId: '' as string,
     /** Timezone for the Google Calendar embed (e.g., 'America/New_York'). */
-    timezone: 'America/New_York' as string,
+    timezone: 'Europe/Istanbul' as string,
   },
 
   // ─── Publications ─────────────────────────────────────────────────────────
@@ -404,11 +396,11 @@ Ankara, Turkey</p>`,
   pages: {
     projects: {
       /** Description shown below the "projects" heading on the projects page. */
-      description: 'A growing collection of your cool projects.',
+      description: 'Research and teaching projects.',
     },
     teaching: {
       /** Description shown below the "teaching" heading on the teaching page. */
-      description: 'Course materials, schedules, and resources for classes taught.',
+      description: 'Tutoring and course material.',
     },
   },
 
