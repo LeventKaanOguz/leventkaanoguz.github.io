@@ -16,5 +16,7 @@ Prof. Altuğ Özpineci, with whom it is developed.
 - **Statistics:** theory uncertainties, information criteria, cross-validation, bootstrap, MCMC and model averaging.
 - **Few-body systems:** a correlated-Gaussian solver for baryons and multiquark configurations.
 
-The source code, the analysis report and the citation information are in the
-[GitHub repository](https://github.com/LeventKaanOguz/Quarkonium-System).
+- **Source code and analysis report:** [GitHub repository](https://github.com/LeventKaanOguz/Quarkonium-System).
+- **Documentation:** [user guide, physics and methods](https://leventkaanoguz.com/Quarkonium-System/).
+- **Citation:** L. K. Oğuz and A. Özpineci, Quarkonium-System, version 2.2.0 (2026),
+  [doi:10.5281/zenodo.24794324](https://doi.org/10.5281/zenodo.24794324).
